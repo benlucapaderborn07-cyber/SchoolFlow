@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
-import "./globals.css";
 
 export const metadata: Metadata = {
   title: "SchoolFlow",
-  description: "Dein smarter digitaler Stundenplan."
+  description: "Dein smartes digitales Klassenbuch.",
 };
 
 export default function RootLayout({
-  children
+  children,
 }: Readonly<{
   children: React.ReactNode;
 }>) {
@@ -16,3 +15,4 @@ export default function RootLayout({
       <body>{children}</body>
     </html>
   );
+}
